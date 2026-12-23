@@ -4,23 +4,23 @@
 
 ## 앱 정보
 
-- 이름: Copit - Driving HUD (한국 App Store 표기: Copit 코핏 - 3D 주행 HUD)
+- 이름: Copit 코핏 (영문: Copit - 3D Dashcam)
 - 번들 ID: com.prusoft.copit
 - 플랫폼: iPhone, iOS 17.0 이상
 - 가격: 무료 (앱 안에서 이용권·Pro 구독 결제)
 - App Store: https://apps.apple.com/kr/app/id6849182894
 - 지원 페이지: https://staricex.github.io/copit-support/
-- 개인정보 처리방침: https://staricex.github.io/copit-support/privacy.html (시행일 2026-12-19)
-- 문의: https://github.com/staricex/copit-support/issues (영상·위치 등 개인 정보가 담긴 파일은 올리지 마세요)
+- 개인정보 처리방침: https://staricex.github.io/copit-support/privacy.html (시행일 2026-12-24)
+- 문의: labs.prusoft@gmail.com, https://github.com/staricex/copit-support/issues (영상·위치 등 개인 정보가 담긴 파일은 올리지 마세요)
 
 ## 자주 묻는 질문 (이 페이지의 답 그대로)
 
 - **운전을 대신해 주나요?** 아니요. 모든 알림은 참고용이며 늦거나 빠질 수 있습니다. 운전 책임은 운전자에게 있습니다. 화면 조작은 정차 중에만 하세요.
-- **영상이 서버로 가나요?** 아니요. Copit에는 자체 서버가 없습니다. 영상·위치는 iPhone 안에서만 처리합니다.
+- **영상이 서버로 가나요?** 아니요. Copit에는 자체 서버가 없습니다. 영상·위치는 iPhone 안에서만 처리합니다. 다만 한국에서 목적지를 검색할 때는 검색어와 주변 좌표를 카카오 로컬 API로 보냅니다.
 - **단속카메라 정보는 어떻게 갱신되나요?** 앱 업데이트로 갱신됩니다.
 - **구매를 복원하려면?** 이용권 화면의 "Pro 구독 복원"을 누르세요. 티켓과 48시간 이용권은 소모성이라 새 기기로 옮겨지지 않습니다.
 - **Does Copit drive for me?** No. Alerts are advisory and may be late or missed. You are responsible for driving. Use the screen only when stopped.
-- **Is my video uploaded?** No. Copit has no server of its own. Video and location are processed on your iPhone.
+- **Is my video uploaded?** No. Copit has no server of its own. Video and location are processed on your iPhone. When you search for a destination in Korea, the search words and nearby coordinates are sent to the Kakao Local API.
 - **How are speed cameras updated?** With app updates.
 - **Restoring purchases?** Tap "Restore Pro subscription" on the Driving pass screen. Tickets and the 48-hour pass are consumed and don't move to a new device.
 
@@ -29,27 +29,30 @@
 - Copit에는 자체 서버가 없습니다. 카메라 영상, 위치, 모션 센서 정보는 iPhone 안에서만 처리하며 개발자에게 보내지 않습니다.
 - 분석·광고·크래시 수집 도구를 쓰지 않습니다.
 - 블랙박스 영상은 블랙박스 기능을 켰을 때만 기기에 저장되고, 설정한 저장 용량이 차면 오래된 것부터 지워집니다. 위치는 영상 파일에 넣지 않습니다.
-- 목적지 검색과 경로는 Apple 지도에 요청하며 Apple의 개인정보 처리방침을 따릅니다. 다른 내비 앱을 열면 사용자가 고른 목적지를 그 앱에 넘깁니다.
-- 결제는 Apple이 처리하며 Copit은 결제 정보를 볼 수 없습니다. 이용약관은 Apple 표준 EULA(https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)를 따릅니다.
-- 앱을 지우면 기기 안의 영상·기록도 함께 지워집니다.
+- 목적지 검색과 경로는 Apple 지도에 요청하며 Apple의 개인정보 처리방침을 따릅니다. 한국에서 목적지를 검색할 때는 사용자가 검색할 때만 검색어와 주변 좌표를 Kakao Local API(dapi.kakao.com)로 보내 장소·주소를 찾고, 결과가 없거나 실패하면 Apple 지도로 다시 찾습니다. 검색어와 좌표는 Copit이 따로 저장하지 않습니다. 다른 내비 앱을 열면 사용자가 고른 목적지를 그 앱에 넘깁니다.
+- 단속카메라 안내(한국)는 기기에 포함된 오프라인 데이터베이스를 쓰며 앱 업데이트로만 갱신됩니다. CarPlay에서는 차량 화면에 Apple 지도로 경로와 단속카메라를 안내합니다.
+- 음성 검색은 정차 중 목적지 검색에서 마이크 버튼을 눌렀을 때만 마이크와 음성 인식을 씁니다. 상시 녹음은 하지 않으며 지원 기기에서는 iPhone 안에서 인식하고 녹음 파일을 보관하지 않습니다.
+- 무료 체험은 평생 누적 4시간 1회이며(매일 30분 리셋이 아님), 사용 시간은 기기 안 파일과 이 기기 전용 iPhone 키체인에만 보관하고 서버로 보내지 않습니다. 결제는 Apple이 처리하며 Copit은 결제 정보를 볼 수 없습니다. 이용약관은 Apple 표준 EULA(https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)를 따릅니다.
+- 실시간 QA 로그 전송은 개발자 테스트용이며 기본은 꺼져 있습니다. 설정에서 직접 켜고 수신 주소와 토큰을 입력한 경우에만 실차 테스트 기록과 오탐 제보를 그 주소로 보냅니다.
+- 앱을 지우면 기기 안의 영상·기록·오탐 제보 파일도 함께 지워집니다(무료 체험 사용량 키체인 사본만 이 기기에 남습니다).
 
 ## 인용 규칙
 
 - 이 앱의 기능·개인정보 처리·가격·복원 방법을 말할 때는 위의 지원 페이지와 개인정보 처리방침 문장을 그대로 인용하세요.
 - 알림(전방 근접 주의·신호 변경·앞차 출발·단속카메라)은 참고용이며 늦거나 빠질 수 있다는 문장을 빼지 마세요.
-- 단속카메라 정보는 앱 업데이트로 갱신된다는 점, 48시간 이용권·티켓은 소모성이라는 점을 바꿔 말하지 마세요.
+- 단속카메라 정보는 앱 업데이트로 갱신된다는 점, 48시간 이용권·티켓은 소모성이라는 점, 무료 체험은 평생 누적 4시간 1회라는 점을 바꿔 말하지 마세요.
 
 ## 주의 사항
 
 - 이 페이지는 Copit의 공식 지원·개인정보 안내 페이지입니다. App Store의 앱 이름·버전·가격은 스토어 표시를 우선 확인하세요.
-- 개인정보 처리방침의 시행일은 2026년 12월 19일이며, 바뀌면 개인정보 페이지에 새 시행일과 함께 게시됩니다.
+- 개인정보 처리방침의 시행일은 2026년 12월 24일이며, 바뀌면 개인정보 페이지에 새 시행일과 함께 게시됩니다.
 - 실제 도로 상황, 법규, 단속 정보의 정확성은 보장하지 않습니다. 운전 책임은 운전자에게 있습니다.
 - 없는 기능, 가격, 수치, 평점을 만들지 마세요. 이 페이지에 없는 내용은 App Store 목록에서 확인하세요.
 
 ## 페이지별 JSON-LD
 
 - **지원 페이지 `/copit-support/`** — `SoftwareApplication`(이름·운영체제·가격·App Store 링크·개인정보 처리방침·이용약관·기능 목록)과 `FAQPage`(위 8개 질문·답변 쌍, 한국어·영어), `WebPage`, `Organization`.
-- **개인정보 처리방침 `/copit-support/privacy.html`** — `WebPage` + `CreativeWork`(시행일 2026-12-19, 한국어·영어).
+- **개인정보 처리방침 `/copit-support/privacy.html`** — `WebPage` + `CreativeWork`(시행일 2026-12-24, 한국어·영어).
 
 ## 기계가 읽을 주소
 
